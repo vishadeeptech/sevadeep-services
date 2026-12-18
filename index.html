@@ -1,0 +1,1407 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" /><meta name="google-site-verification" content="UxBZYVDRNTP-UO7yjzKviQylk7UJmZ5A7UIzDbQgiRg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SevaDeep Services | Local Assistance Starting ₹49 &amp; Careers — Patna</title>
+  <meta name="description" content="SevaDeep Services (Founded by Deepak Kumar) — Trusted 24/7 local assistance starting from ₹49 in Danapur & Patna, plus online Career Portal." />
+  <meta name="author" content="Deepak Kumar - SevaDeep Services" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              navy: '#0B1F3A',
+              slate: '#16325C',
+              amber: '#D97706',
+              amberHover: '#B45309',
+              surface: '#F8FAFC',
+              whatsapp: '#16A34A',
+              whatsappDark: '#15803D'
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans Devanagari"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', sans-serif;
+      background-color: #F8FAFC;
+      color: #0F172A;
+    }
+    .nav-link.active {
+      color: #0B1F3A;
+      background-color: #F1F5F9;
+      font-weight: 700;
+    }
+    .service-card {
+      transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .service-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 25px -5px rgba(11, 31, 58, 0.08), 0 8px 10px -6px rgba(11, 31, 58, 0.04);
+      border-color: #CBD5E1;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-brand-navy selection:text-white pb-16 md:pb-0">
+
+  <!-- TOP UTILITY BAR -->
+  <div class="bg-brand-navy text-slate-200 text-xs py-2 px-4 border-b border-white/10">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2 font-medium">
+        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+        <span data-i18n="top_bar">24/7 Local Assistance Starting from ₹49 • Danapur &amp; Patna</span>
+      </div>
+      <div class="hidden sm:flex items-center gap-4 text-slate-300">
+        <a href="tel:+918579920667" class="hover:text-white transition">Call: +91 85799 20667</a>
+        <span>|</span>
+        <a href="mailto:sevadeepservices@gmail.com" class="hover:text-white transition">sevadeepservices@gmail.com</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN HEADER & CLEAN NAVIGATION -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between gap-4">
+      
+      <!-- Custom SD Shield Brand Logo -->
+      <button type="button" onclick="switchView('home')" class="flex items-center gap-3 text-left shrink-0 group focus:outline-none">
+        <div class="w-11 h-11 rounded-xl bg-brand-navy flex items-center justify-center shadow-md border border-brand-amber/50 group-hover:bg-brand-slate transition">
+          <svg class="w-7 h-7" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M20 3L6 9V19C6 28.5 12 36.5 20 38.5C28 36.5 34 28.5 34 19V9L20 3Z" fill="#0B1F3A" stroke="#D97706" stroke-width="2.5"/>
+            <text x="20" y="24" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="13" letter-spacing="-0.5">SD</text>
+            <path d="M13 28.5L18 32L28 24" stroke="#D97706" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div>
+          <span class="text-xl sm:text-2xl font-extrabold tracking-tight text-brand-navy block leading-none">
+            Seva<span class="text-brand-amber">Deep</span>
+          </span>
+          <span class="text-[10px] font-bold tracking-widest uppercase text-slate-500 block mt-1" data-i18n="brand_sub">
+            Services • Patna
+          </span>
+        </div>
+      </button>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="hidden lg:flex items-center gap-1.5 text-sm font-semibold text-slate-600">
+        <button type="button" onclick="switchView('home')" id="nav-home" class="nav-link active px-3.5 py-2 rounded-lg hover:text-brand-navy hover:bg-slate-50 transition" data-i18n="nav_home">Home</button>
+        <button type="button" onclick="switchView('services')" id="nav-services" class="nav-link px-3.5 py-2 rounded-lg hover:text-brand-navy hover:bg-slate-50 transition" data-i18n="nav_services">Services (₹49+)</button>
+        <button type="button" onclick="switchView('about')" id="nav-about" class="nav-link px-3.5 py-2 rounded-lg hover:text-brand-navy hover:bg-slate-50 transition" data-i18n="nav_about">About Us</button>
+        <button type="button" onclick="switchView('contact')" id="nav-contact" class="nav-link px-3.5 py-2 rounded-lg hover:text-brand-navy hover:bg-slate-50 transition" data-i18n="nav_contact">Contact Us</button>
+      </nav>
+
+      <!-- Right Controls: Language Toggle + Separate Careers Portal Button -->
+      <div class="flex items-center gap-2.5 shrink-0">
+        <!-- English / Hindi Switcher -->
+        <div class="inline-flex rounded-lg border border-slate-200 bg-slate-100 p-0.5 text-xs font-bold">
+          <button type="button" id="lang-en" onclick="setLanguage('en')" class="px-2.5 py-1.5 rounded-md bg-white text-brand-navy shadow-sm transition">EN</button>
+          <button type="button" id="lang-hi" onclick="setLanguage('hi')" class="px-2.5 py-1.5 rounded-md text-slate-600 hover:text-brand-navy transition">हिंदी</button>
+        </div>
+
+        <!-- Dedicated Job Seeker Portal Button -->
+        <button type="button" onclick="switchView('careers')" id="nav-careers" class="inline-flex items-center gap-1.5 px-3.5 sm:px-4 py-2.5 rounded-lg bg-brand-amber hover:bg-brand-amberHover text-white font-bold text-xs sm:text-sm shadow-sm transition">
+          <span data-i18n="nav_careers">Careers / Jobs</span>
+        </button>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" aria-label="Menu" class="lg:hidden p-2 rounded-lg text-slate-700 hover:bg-slate-100">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-100 px-4 py-3 space-y-1.5 shadow-xl">
+      <button type="button" onclick="switchView('home')" class="w-full text-left py-2.5 px-3 rounded-lg font-semibold text-slate-700 hover:bg-slate-50" data-i18n="nav_home">Home</button>
+      <button type="button" onclick="switchView('services')" class="w-full text-left py-2.5 px-3 rounded-lg font-semibold text-slate-700 hover:bg-slate-50" data-i18n="nav_services">Services (₹49+)</button>
+      <button type="button" onclick="switchView('about')" class="w-full text-left py-2.5 px-3 rounded-lg font-semibold text-slate-700 hover:bg-slate-50" data-i18n="nav_about">About Us</button>
+      <button type="button" onclick="switchView('contact')" class="w-full text-left py-2.5 px-3 rounded-lg font-semibold text-slate-700 hover:bg-slate-50" data-i18n="nav_contact">Contact Us</button>
+      <button type="button" onclick="switchView('careers')" class="w-full text-left py-2.5 px-3 rounded-lg font-bold text-brand-amberHover bg-amber-50" data-i18n="mob_careers">Job Seeker Portal (Apply Online)</button>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- CUSTOMER PORTAL: VIEW 1 (HOME + STARTING ₹49 + BOOKING CARD)          -->
+  <!-- ===================================================================== -->
+  <main id="view-home" class="view-section">
+    
+    <!-- HERO SECTION -->
+    <section class="bg-gradient-to-br from-brand-navy via-brand-slate to-slate-900 text-white py-12 sm:py-20 px-4">
+      <div class="max-w-7xl mx-auto grid lg:grid-cols-12 gap-10 items-center">
+        
+        <!-- Left Value Proposition -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="flex flex-wrap items-center gap-2.5">
+            <span class="inline-flex items-center px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-amber-300 text-xs font-bold uppercase tracking-wider" data-i18n="hero_loc">
+              Danapur Cantt • Saguna More • Patna
+            </span>
+            <span class="inline-flex items-center px-3.5 py-1.5 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 text-xs font-extrabold uppercase tracking-wider" data-i18n="hero_price_badge">
+              Services Starting from ₹49
+            </span>
+          </div>
+          
+          <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight" data-i18n="hero_title">
+            Reliable Local Workforce &amp; <span class="text-brand-amber">On-Demand Assistance</span> Starting at ₹49
+          </h1>
+          
+          <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl" data-i18n="hero_subtitle">
+            From quick bike pickup-drop and document delivery to home &amp; office management, certified electricians, plumbers, and senior citizen care — SevaDeep Services delivers trusted help 24/7.
+          </p>
+
+          <!-- Clean CTAs -->
+          <div class="pt-1 flex flex-col sm:flex-row gap-3.5">
+            <button type="button" onclick="switchView('services')" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-brand-amber hover:bg-brand-amberHover text-white font-bold text-sm sm:text-base shadow-lg transition" data-i18n="hero_cta_services">
+              Explore All 7 Services (₹49+) →
+            </button>
+            <button type="button" onclick="switchView('careers')" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-bold text-sm sm:text-base transition" data-i18n="hero_cta_careers">
+              Job Seeker? Apply Here
+            </button>
+          </div>
+
+          <!-- Key Metrics -->
+          <div class="pt-6 grid grid-cols-3 gap-4 border-t border-white/15">
+            <div>
+              <p class="font-extrabold text-brand-amber text-xl sm:text-2xl">₹49+</p>
+              <p class="text-xs sm:text-sm text-slate-300" data-i18n="stat_1">Affordable Starting Rate</p>
+            </div>
+            <div>
+              <p class="font-extrabold text-white text-xl sm:text-2xl">24/7</p>
+              <p class="text-xs sm:text-sm text-slate-300" data-i18n="stat_2">Round-the-Clock Dispatch</p>
+            </div>
+            <div>
+              <p class="font-extrabold text-white text-xl sm:text-2xl" data-i18n="stat_3_num">Verified</p>
+              <p class="text-xs sm:text-sm text-slate-300" data-i18n="stat_3">Local Patna Workforce</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Quick Service Request Card (Customers Only) -->
+        <div id="quick-book-card" class="lg:col-span-5 bg-white text-slate-900 rounded-2xl p-6 sm:p-7 shadow-2xl border border-slate-100">
+          <div class="flex items-center justify-between mb-2">
+            <div>
+              <span class="text-[11px] font-extrabold uppercase tracking-widest text-brand-amber" data-i18n="book_tag">Customer Booking Desk</span>
+              <h2 class="text-xl sm:text-2xl font-extrabold text-brand-navy mt-0.5" data-i18n="book_title">Book a Service Now</h2>
+            </div>
+            <span class="px-3 py-1 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-extrabold" data-i18n="badge_49">Starts ₹49</span>
+          </div>
+          <p class="text-xs text-slate-500 mb-4" data-i18n="book_desc">Select your required service and area for immediate dispatch.</p>
+
+          <!-- Booking Confirmation Box -->
+          <div id="custThankYou" class="hidden bg-emerald-50 border border-emerald-300 rounded-xl p-5 text-center space-y-2.5 mb-3">
+            <div class="w-11 h-11 rounded-full bg-emerald-600 text-white flex items-center justify-center text-xl mx-auto">✓</div>
+            <h3 class="font-extrabold text-emerald-950 text-base" data-i18n="book_thanks_title">Service Request Received</h3>
+            <p class="text-xs text-emerald-800 leading-relaxed" data-i18n="book_thanks_desc">Thank you! Our Danapur operations team has received your request and will contact you shortly.</p>
+            <button type="button" onclick="resetBookingForm()" class="text-xs font-bold text-brand-navy underline pt-1" data-i18n="book_another">Submit Another Request</button>
+          </div>
+
+          <form id="custBookingForm" action="https://formsubmit.co/sevadeepservices@gmail.com" method="POST" class="space-y-3.5">
+            <input type="hidden" name="_subject" value="New Customer Service Booking - SevaDeep Services" />
+            <input type="hidden" name="_template" value="table" />
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="hidden" name="_next" value="https://sevadeepservices.netlify.app/?booked=true" />
+
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="lbl_cust_name">Full Name *</label>
+              <input type="text" name="Customer_Name" id="custName" required data-placeholder-en="Enter your full name" data-placeholder-hi="अपना पूरा नाम लिखें" placeholder="Enter your full name" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-brand-navy focus:ring-1 focus:ring-brand-navy" />
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="lbl_cust_phone">Mobile / WhatsApp Number *</label>
+              <input type="tel" name="Customer_Phone" id="custPhone" required pattern="[0-9]{10}" data-placeholder-en="10-digit mobile number" data-placeholder-hi="10 अंकों का मोबाइल नंबर" placeholder="10-digit mobile number" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-brand-navy focus:ring-1 focus:ring-brand-navy" />
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="lbl_cust_service">Select Service Required *</label>
+              <select name="Service_Required" id="custService" required class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm bg-white focus:outline-none focus:border-brand-navy focus:ring-1 focus:ring-brand-navy">
+                <option value="Bike Pickup & Drop" data-i18n="opt_s1">1. Bike Pickup &amp; Drop (Starts ₹49)</option>
+                <option value="Parcel & Document Delivery" data-i18n="opt_s2">2. Parcel &amp; Document Delivery (Starts ₹49)</option>
+                <option value="Wedding & Event Management Staff" data-i18n="opt_s3">3. Wedding &amp; Event Management Staff</option>
+                <option value="Home & Office Management (Shifting, Attendant & Cleaning)" data-i18n="opt_s4">4. Home &amp; Office Management (Shifting, Attendant &amp; Cleaning)</option>
+                <option value="Electrician & Plumber Services" data-i18n="opt_s5">5. Electrician &amp; Plumber Services</option>
+                <option value="Shopping & Medicine Delivery" data-i18n="opt_s6">6. Shopping &amp; Medicine Delivery (Starts ₹49)</option>
+                <option value="Senior Citizen Care & Hospital Assistance" data-i18n="opt_s7">7. Senior Citizen Care &amp; Hospital Assistance</option>
+              </select>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="lbl_cust_area">Service Location / Area *</label>
+              <input type="text" name="Customer_Area" id="custArea" required data-placeholder-en="e.g., Saguna More, Danapur Cantt, Bailey Road" data-placeholder-hi="जैसे: सगुना मोड़, दानापुर कैंट, बेली रोड" placeholder="e.g., Saguna More, Danapur Cantt, Bailey Road" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-brand-navy focus:ring-1 focus:ring-brand-navy" />
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="lbl_cust_note">Requirement Details &amp; Preferred Time (Optional)</label>
+              <input type="text" name="Work_Details" id="custNote" data-placeholder-en="Describe your task or preferred timing" data-placeholder-hi="काम का विवरण और समय लिखें" placeholder="Describe your task or preferred timing" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-brand-navy focus:ring-1 focus:ring-brand-navy" />
+            </div>
+
+            <label class="flex items-center gap-2 text-xs text-slate-600 cursor-pointer pt-0.5">
+              <input type="checkbox" id="custAlsoWa" checked class="rounded border-slate-300 text-brand-navy focus:ring-brand-navy" />
+              <span data-i18n="chk_also_wa">Also send instant copy on WhatsApp for faster dispatch</span>
+            </label>
+
+            <button type="button" onclick="handleCustomerBooking()" class="w-full py-3 px-4 rounded-xl bg-brand-navy hover:bg-brand-slate text-white font-bold text-sm shadow-md transition flex items-center justify-center gap-2" data-i18n="btn_submit_booking">
+              Confirm Service Request →
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- HOME PREVIEW OF SERVICES + SEPARATE CAREERS CALLOUT -->
+    <section class="py-14 px-4 max-w-7xl mx-auto">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-4">
+        <div>
+          <span class="text-xs font-extrabold uppercase tracking-widest text-brand-amber" data-i18n="sec_srv_tag">Our Core Capabilities</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-brand-navy mt-1" data-i18n="sec_srv_title">7 Specialized Local Services</h2>
+        </div>
+        <button type="button" onclick="switchView('services')" class="text-sm font-bold text-brand-navy hover:text-brand-amber transition self-start sm:self-auto" data-i18n="view_all_srv">
+          View All Services &amp; Rates →
+        </button>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="bg-white p-5 rounded-2xl border border-slate-200/90 shadow-sm">
+          <div class="flex items-center justify-between mb-2.5">
+            <span class="text-2xl">🏍️</span>
+            <span class="text-[11px] font-extrabold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded">From ₹49</span>
+          </div>
+          <h3 class="font-bold text-brand-navy text-base" data-i18n="hp_s1_t">Bike Pickup &amp; Drop</h3>
+          <p class="text-xs text-slate-600 mt-1.5 leading-relaxed" data-i18n="hp_s1_d">Safe, punctual two-wheeler commute across Danapur, Saguna More &amp; Patna.</p>
+        </div>
+        <div class="bg-white p-5 rounded-2xl border border-slate-200/90 shadow-sm">
+          <div class="flex items-center justify-between mb-2.5">
+            <span class="text-2xl">📦</span>
+            <span class="text-[11px] font-extrabold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded">From ₹49</span>
+          </div>
+          <h3 class="font-bold text-brand-navy text-base" data-i18n="hp_s2_t">Parcel &amp; Document Delivery</h3>
+          <p class="text-xs text-slate-600 mt-1.5 leading-relaxed" data-i18n="hp_s2_d">Same-day secure handover of urgent files, keys, parcels &amp; medicines.</p>
+        </div>
+        <div class="bg-white p-5 rounded-2xl border border-slate-200/90 shadow-sm">
+          <div class="flex items-center justify-between mb-2.5">
+            <span class="text-2xl">🏢</span>
+            <span class="text-[11px] font-bold text-brand-navy bg-slate-100 px-2 py-0.5 rounded">On-Demand</span>
+          </div>
+          <h3 class="font-bold text-brand-navy text-base" data-i18n="hp_s3_t">Home &amp; Office Management</h3>
+          <p class="text-xs text-slate-600 mt-1.5 leading-relaxed" data-i18n="hp_s3_d">Trained staff for shifting, attendant duties, deep cleaning &amp; event logistics.</p>
+        </div>
+        <div class="bg-white p-5 rounded-2xl border border-slate-200/90 shadow-sm">
+          <div class="flex items-center justify-between mb-2.5">
+            <span class="text-2xl">🩺</span>
+            <span class="text-[11px] font-bold text-brand-navy bg-slate-100 px-2 py-0.5 rounded">Verified Care</span>
+          </div>
+          <h3 class="font-bold text-brand-navy text-base" data-i18n="hp_s4_t">Senior Citizen Care</h3>
+          <p class="text-xs text-slate-600 mt-1.5 leading-relaxed" data-i18n="hp_s4_d">Respectful, trustworthy attendants for hospital visits, banking &amp; daily support.</p>
+        </div>
+      </div>
+
+      <!-- Separate Job Seeker Portal Banner -->
+      <div class="mt-12 bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div class="space-y-1.5 max-w-2xl">
+          <span class="inline-block px-2.5 py-0.5 rounded bg-amber-100 text-brand-amberHover text-xs font-bold uppercase" data-i18n="home_career_tag">Separate Job Seeker Portal</span>
+          <h3 class="text-xl font-extrabold text-brand-navy" data-i18n="home_career_title">Looking for Work in Patna &amp; Danapur?</h3>
+          <p class="text-sm text-slate-600" data-i18n="home_career_desc">Join our verified team of Riders, Delivery Executives, Electricians, Plumbers, Cleaners, and Field Attendants. Open our dedicated Careers portal to upload your Resume.</p>
+        </div>
+        <button type="button" onclick="switchView('careers')" class="shrink-0 px-6 py-3 rounded-xl bg-brand-amber hover:bg-brand-amberHover text-white font-bold text-sm shadow transition" data-i18n="home_career_btn">
+          Go to Careers Portal →
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- CUSTOMER PORTAL: VIEW 2 (ALL 7 SERVICES DIRECTORY)                    -->
+  <!-- ===================================================================== -->
+  <section id="view-services" class="view-section hidden py-12 sm:py-16 px-4 max-w-7xl mx-auto">
+    <div class="text-center max-w-3xl mx-auto mb-12">
+      <span class="inline-block px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-extrabold uppercase tracking-wider mb-2" data-i18n="srv_dir_tag">
+        Services Starting from ₹49
+      </span>
+      <h1 class="text-3xl sm:text-4xl font-extrabold text-brand-navy mt-1" data-i18n="srv_page_title">Our 7 Core Services in Danapur &amp; Patna</h1>
+      <p class="text-slate-600 text-sm sm:text-base mt-2" data-i18n="srv_page_desc">
+        Select any service below to pre-fill your booking request. Transparent pricing starting at ₹49, background-verified staff, and 24/7 availability.
+      </p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <!-- 1. Bike Pickup & Drop -->
+      <div class="service-card bg-white rounded-2xl p-6 border border-slate-200 flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between mb-4">
+            <div class="w-12 h-12 rounded-xl bg-blue-50 text-brand-navy flex items-center justify-center text-2xl">🏍️</div>
+            <span class="px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-800 text-xs font-extrabold">Starts ₹49</span>
+          </div>
+          <h3 class="text-lg font-extrabold text-brand-navy" data-i18n="s1_title">1. Bike Pickup &amp; Drop</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed" data-i18n="s1_desc">
+            Safe, timely two-wheeler pickup and drop service across Danapur Cantt, Saguna More, Danapur Station, Bailey Road, and Patna city.
+          </p>
+        </div>
+        <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between">
+          <span class="text-xs font-semibold text-slate-500" data-i18n="s1_sub">Point-to-Point Commute</span>
+          <button type="button" onclick="selectServiceAndBook('Bike Pickup & Drop')" class="text-sm font-bold text-brand-amber hover:text-brand-amberHover" data-i18n="btn_book_srv">Book Service →</button>
+        </div>
+      </div>
+
+      <!-- 2. Parcel & Document Delivery -->
+      <div class="service-card bg-white rounded-2xl p-6 border border-slate-200 flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between mb-4">
+            <div class="w-12 h-12 rounded-xl bg-amber-50 text-brand-amber flex items-center justify-center text-2xl">📦</div>
+            <span class="px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-800 text-xs font-extrabold">Starts ₹49</span>
+          </div>
+          <h3 class="text-lg font-extrabold text-brand-navy" data-i18n="s2_title">2. Parcel &amp; Document Delivery</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed" data-i18n="s2_desc">
+            Dedicated same-day courier for confidential office documents, keys, tiffins, and urgent parcels anywhere in Patna with direct handover confirmation.
+          </p>
+        </div>
+        <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between">
+          <span class="text-xs font-semibold text-slate-500" data-i18n="s2_sub">Same-Day Express</span>
+          <button type="button" onclick="selectServiceAndBook('Parcel & Document Delivery')" class="text-sm font-bold text-brand-amber hover:text-brand-amberHover" data-i18n="btn_book_srv">Book Service →</button>
+        </div>
+      </div>
+
+      <!-- 3. Wedding & Event Management Staff -->
+      <div class="service-card bg-white rounded-2xl p-6 border border-slate-200 flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between mb-4">
+            <div class="w-12 h-12 rounded-xl bg-rose-50 text-rose-600 flex items-center justify-center text-2xl">🎊</div>
+            <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-brand-navy text-xs font-bold">Hourly / Shift</span>
+          </div>
+          <h3 class="text-lg font-extrabold text-brand-navy" data-i18n="s3_title">3. Wedding &amp; Event Management Staff</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed" data-i18n="s3_desc">
+            Disciplined event helpers for guest hospitality, market errands, venue coordination, serving assistance, and post-event cleanup.
+          </p>
+        </div>
+        <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between">
+          <span class="text-xs font-semibold text-slate-500" data-i18n="s3_sub">Shift / Full-Day Crew</span>
+          <button type="button" onclick="selectServiceAndBook('Wedding & Event Management Staff')" class="text-sm font-bold text-brand-amber hover:text-brand-amberHover" data-i18n="btn_book_srv">Book Service →</button>
+        </div>
+      </div>
+
+      <!-- 4. Home & Office Management -->
+      <div class="service-card bg-white rounded-2xl p-6 border border-slate-200 flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between mb-4">
+            <div class="w-12 h-12 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center text-2xl">🏢</div>
+            <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-brand-navy text-xs font-bold">Custom Quote</span>
+          </div>
+          <h3 class="text-lg font-extrabold text-brand-navy" data-i18n="s4_title">4. Home &amp; Office Management</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed" data-i18n="s4_desc">
+            Complete facility support including <strong>House/Office Shifting</strong>, trained <strong>Office/Home Attendants</strong>, heavy furniture handling, and professional <strong>Deep Cleaning</strong>.
+          </p>
+        </div>
+        <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between">
+          <span class="text-xs font-semibold text-slate-500" data-i18n="s4_sub">Shifting • Attendant • Cleaning</span>
+          <button type="button" onclick="selectServiceAndBook('Home & Office Management (Shifting, Attendant & Cleaning)')" class="text-sm font-bold text-brand-amber hover:text-brand-amberHover" data-i18n="btn_book_srv">Book Service →</button>
+        </div>
+      </div>
+
+      <!-- 5. Electrician & Plumber Services -->
+      <div class="service-card bg-white rounded-2xl p-6 border border-slate-200 flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between mb-4">
+            <div class="w-12 h-12 rounded-xl bg-cyan-50 text-cyan-700 flex items-center justify-center text-2xl">🔧</div>
+            <span class="px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-800 text-xs font-extrabold">Visit ₹99+</span>
+          </div>
+          <h3 class="text-lg font-extrabold text-brand-navy" data-i18n="s5_title">5. Electrician &amp; Plumber Services</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed" data-i18n="s5_desc">
+            Skilled technicians for electrical repairs (switches, fans, inverters, wiring) and plumbing maintenance (tap fittings, pipe leaks, tank connections).
+          </p>
+        </div>
+        <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between">
+          <span class="text-xs font-semibold text-slate-500" data-i18n="s5_sub">On-Call Maintenance</span>
+          <button type="button" onclick="selectServiceAndBook('Electrician & Plumber Services')" class="text-sm font-bold text-brand-amber hover:text-brand-amberHover" data-i18n="btn_book_srv">Book Service →</button>
+        </div>
+      </div>
+
+      <!-- 6. Shopping & Medicine Delivery -->
+      <div class="service-card bg-white rounded-2xl p-6 border border-slate-200 flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between mb-4">
+            <div class="w-12 h-12 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center text-2xl">🛒</div>
+            <span class="px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-800 text-xs font-extrabold">Starts ₹49</span>
+          </div>
+          <h3 class="text-lg font-extrabold text-brand-navy" data-i18n="s6_title">6. Shopping &amp; Medicine Delivery</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed" data-i18n="s6_desc">
+            Prompt doorstep delivery of prescription medicines from pharmacies, daily groceries, fresh produce, and household essentials.
+          </p>
+        </div>
+        <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between">
+          <span class="text-xs font-semibold text-slate-500" data-i18n="s6_sub">Urgent Doorstep Runner</span>
+          <button type="button" onclick="selectServiceAndBook('Shopping & Medicine Delivery')" class="text-sm font-bold text-brand-amber hover:text-brand-amberHover" data-i18n="btn_book_srv">Book Service →</button>
+        </div>
+      </div>
+
+      <!-- 7. Senior Citizen Care & Hospital Assistance -->
+      <div class="service-card bg-brand-navy text-white rounded-2xl p-6 sm:p-8 sm:col-span-2 lg:col-span-3 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 shadow-xl">
+        <div class="flex items-start gap-4">
+          <div class="w-14 h-14 rounded-2xl bg-white/10 flex items-center justify-center text-3xl shrink-0">🩺</div>
+          <div>
+            <span class="text-xs font-extrabold uppercase tracking-wider text-amber-300" data-i18n="s7_tag">Dedicated Elder &amp; Medical Support</span>
+            <h3 class="text-xl sm:text-2xl font-extrabold mt-0.5" data-i18n="s7_title">7. Senior Citizen Care &amp; Hospital Assistance</h3>
+            <p class="text-sm text-slate-200 mt-2 max-w-3xl leading-relaxed" data-i18n="s7_desc">
+              Compassionate, background-verified attendants to accompany elderly family members for hospital OPD visits, diagnostic tests, pharmacy queues, bank documentation, and day-to-day personal assistance.
+            </p>
+          </div>
+        </div>
+        <button type="button" onclick="selectServiceAndBook('Senior Citizen Care & Hospital Assistance')" class="shrink-0 px-6 py-3.5 rounded-xl bg-brand-amber hover:bg-brand-amberHover text-white font-bold text-sm shadow-lg transition" data-i18n="s7_btn">
+          Book Care Assistance →
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- VIEW 3: ABOUT US & FOUNDER (WITH deepak.jpg)                          -->
+  <!-- ===================================================================== -->
+  <section id="view-about" class="view-section hidden py-12 sm:py-16 px-4 max-w-6xl mx-auto space-y-12">
+    <div class="grid md:grid-cols-12 gap-8 items-center bg-white rounded-3xl p-6 sm:p-10 border border-slate-200 shadow-sm">
+      
+      <!-- Founder Profile -->
+      <div class="md:col-span-5 text-center border-b md:border-b-0 md:border-r border-slate-200 pb-6 md:pb-0 md:pr-8">
+        <div class="relative w-32 h-32 mx-auto mb-4">
+          <img src="deepak.jpg" alt="Deepak Kumar - Founder of SevaDeep Services" class="w-32 h-32 rounded-full object-cover object-top border-4 border-brand-amber/40 shadow-md mx-auto" />
+          <span class="absolute bottom-1 right-1 w-5 h-5 rounded-full bg-emerald-500 border-2 border-white"></span>
+        </div>
+        <span class="inline-block px-3 py-1 rounded-full bg-blue-50 text-brand-navy text-xs font-extrabold uppercase tracking-wider" data-i18n="abt_role">Founder &amp; Managing Director</span>
+        <h2 class="text-2xl font-extrabold text-brand-navy mt-2">Deepak Kumar</h2>
+        <p class="text-xs font-semibold text-slate-500">SevaDeep Services • Danapur, Patna</p>
+        <p class="text-sm text-slate-600 mt-4 leading-relaxed italic" data-i18n="abt_quote">
+          "Our mission is to build Patna's most dependable local service network—where every household gets verified, respectful assistance starting at just ₹49, and hardworking local youth earn dignified employment."
+        </p>
+      </div>
+
+      <!-- Company Story -->
+      <div class="md:col-span-7 space-y-4">
+        <span class="text-xs font-extrabold uppercase tracking-widest text-brand-amber" data-i18n="abt_tag">About SevaDeep Services</span>
+        <h1 class="text-2xl sm:text-3xl font-extrabold text-brand-navy" data-i18n="abt_title">Organized Local Manpower &amp; Essential Services for Patna</h1>
+        <p class="text-slate-600 text-sm sm:text-base leading-relaxed" data-i18n="abt_desc">
+          Established in Danapur Cantt (Saguna More), <strong>SevaDeep Services</strong> bridges the gap between busy urban households and reliable, verified local workers. Whether you need immediate logistics support, skilled home maintenance, office management staff, or compassionate elder care, our operations desk coordinates every task end-to-end.
+        </p>
+        <div class="grid sm:grid-cols-2 gap-3 pt-2 text-xs font-bold text-brand-navy">
+          <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/80" data-i18n="abt_p1">✓ Identity-Verified Field Staff</div>
+          <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/80" data-i18n="abt_p2">✓ Affordable Rates Starting ₹49</div>
+          <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/80" data-i18n="abt_p3">✓ 24/7 Dispatch Availability</div>
+          <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/80" data-i18n="abt_p4">✓ Direct Founder Accountability</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- JOB SEEKER PORTAL: VIEW 4 (SEPARATE CAREERS PAGE / PORTAL)            -->
+  <!-- ===================================================================== -->
+  <section id="view-careers" class="view-section hidden py-12 sm:py-16 px-4 max-w-4xl mx-auto">
+    
+    <!-- Top Back to Customer Portal Link -->
+    <div class="mb-6 flex items-center justify-between">
+      <button type="button" onclick="switchView('home')" class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-slate-600 hover:text-brand-navy transition" data-i18n="back_cust">
+        ← Back to Customer Services
+      </button>
+      <span class="text-xs font-extrabold uppercase tracking-wider text-brand-amber bg-amber-50 px-3 py-1 rounded-full border border-amber-200" data-i18n="job_only_tag">
+        Job Seeker Portal
+      </span>
+    </div>
+
+    <div class="text-center max-w-2xl mx-auto mb-8">
+      <span class="inline-block px-3.5 py-1 rounded-full bg-brand-navy text-white text-xs font-extrabold uppercase tracking-wider mb-2" data-i18n="car_badge">
+        SevaDeep Recruitment Portal
+      </span>
+      <h1 class="text-2xl sm:text-4xl font-extrabold text-brand-navy" data-i18n="car_title">Apply for Job Opportunities</h1>
+      <p class="text-slate-600 text-sm sm:text-base mt-2" data-i18n="car_subtitle">
+        Complete the application form below and upload your Resume / CV. Only your Resume is mandatory; additional certificates will be verified during onboarding.
+      </p>
+    </div>
+
+    <!-- JOB APPLICATION CONFIRMATION BANNER -->
+    <div id="jobThankYouBanner" class="hidden mb-8">
+      <div class="bg-emerald-50 border-2 border-emerald-500 rounded-2xl p-6 sm:p-8 text-center shadow-md space-y-3">
+        <div class="w-14 h-14 rounded-full bg-emerald-600 text-white flex items-center justify-center text-3xl mx-auto">✓</div>
+        <h2 class="text-2xl font-extrabold text-emerald-950" data-i18n="job_thx_t">Application Submitted Successfully</h2>
+        <p class="text-sm text-emerald-900">
+          <span data-i18n="job_thx_id">Reference Application ID:</span> <strong id="shownAppId" class="bg-white px-3 py-1 rounded border border-emerald-300 text-brand-navy"></strong>
+        </p>
+        <p class="text-xs sm:text-sm text-slate-700 max-w-xl mx-auto leading-relaxed" data-i18n="job_thx_d">
+          Thank you for applying to <strong>SevaDeep Services</strong>. Our recruitment team will review your Resume and contact you for verification and onboarding.
+        </p>
+        <div class="pt-2">
+          <button type="button" onclick="resetJobForm()" class="px-5 py-2.5 rounded-xl bg-brand-navy text-white font-bold text-xs" data-i18n="job_thx_btn">Submit Another Application</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- PROFESSIONAL JOB APPLICATION FORM -->
+    <form id="jobForm" action="https://formsubmit.co/sevadeepservices@gmail.com" method="POST" enctype="multipart/form-data" class="bg-white rounded-2xl shadow-lg border border-slate-200 p-6 sm:p-8 space-y-8">
+      
+      <input type="hidden" name="_subject" value="New Job Application - SevaDeep Services Career Portal" />
+      <input type="hidden" name="_template" value="table" />
+      <input type="hidden" name="_captcha" value="false" />
+      <input type="hidden" name="_next" id="nextRedirectUrl" value="https://sevadeepservices.netlify.app/?applied=true" />
+      <input type="hidden" name="Application_ID" id="appIdField" />
+
+      <!-- 1. Job Role & Employment Type -->
+      <div>
+        <h3 class="text-base sm:text-lg font-extrabold text-brand-navy border-b border-slate-200 pb-2 mb-4" data-i18n="jf_sec1">1. Position &amp; Job Type</h3>
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="jf_pos">Applying For Position *</label>
+            <select name="Applying_Position" id="position" required class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm bg-white focus:outline-none focus:border-brand-navy">
+              <option value="Bike Rider (Pickup & Drop)" data-i18n="jp_1">Bike Rider (Pickup &amp; Drop)</option>
+              <option value="Parcel & Medicine Delivery Executive" data-i18n="jp_2">Parcel &amp; Medicine Delivery Executive</option>
+              <option value="Home & Office Management (Shifting / Attendant / Cleaning)" data-i18n="jp_3">Home &amp; Office Management (Shifting / Attendant / Cleaning)</option>
+              <option value="Electrician" data-i18n="jp_4">Electrician</option>
+              <option value="Plumber" data-i18n="jp_5">Plumber</option>
+              <option value="Wedding & Event Staff" data-i18n="jp_6">Wedding &amp; Event Management Staff</option>
+              <option value="Senior Citizen Care Attendant" data-i18n="jp_7">Senior Citizen Care Attendant</option>
+              <option value="Field Supervisor / Coordinator" data-i18n="jp_8">Field Supervisor / Coordinator</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="jf_jtype">Job Type Preference *</label>
+            <select name="Job_Type" id="jobType" required class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm bg-white focus:outline-none focus:border-brand-navy">
+              <option value="Full-Time" data-i18n="jt_1">Full-Time</option>
+              <option value="Part-Time" data-i18n="jt_2">Part-Time</option>
+              <option value="Shift / On-Call Basis" data-i18n="jt_3">Shift / On-Call Basis</option>
+              <option value="Weekend / Event Basis" data-i18n="jt_4">Weekend / Event Basis</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="jf_loc">Preferred Work Location *</label>
+            <input type="text" name="Preferred_Location" id="prefLocation" required data-placeholder-en="e.g., Danapur, Saguna More, Bailey Road, All Patna" data-placeholder-hi="जैसे: दानापुर, सगुना मोड़, बेली रोड, पूरा पटना" placeholder="e.g., Danapur, Saguna More, Bailey Road, All Patna" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-brand-navy" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="jf_join">Joining Availability *</label>
+            <select name="Joining_Availability" id="joining" required class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm bg-white focus:outline-none focus:border-brand-navy">
+              <option value="Immediate" data-i18n="ja_1">Immediate</option>
+              <option value="Within 3 Days" data-i18n="ja_2">Within 3 Days</option>
+              <option value="Within 7 Days" data-i18n="ja_3">Within 7 Days</option>
+              <option value="Within 15 Days" data-i18n="ja_4">Within 15 Days</option>
+            </select>
+          </div>
+          <div class="sm:col-span-2">
+            <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="jf_sal">Expected Monthly Salary (₹) *</label>
+            <input type="text" name="Expected_Salary" id="salary" required data-placeholder-en="e.g., ₹12,000 - ₹16,000 per month" data-placeholder-hi="जैसे: ₹12,000 - ₹16,000 प्रति माह" placeholder="e.g., ₹12,000 - ₹16,000 per month" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-brand-navy" />
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. Candidate Personal Details -->
+      <div>
+        <h3 class="text-base sm:text-lg font-extrabold text-brand-navy border-b border-slate-200 pb-2 mb-4" data-i18n="jf_sec2">2. Personal Information</h3>
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="jf_name">Full Name *</label>
+            <input type="text" name="Full_Name" id="fullName" required data-placeholder-en="Enter your full legal name" data-placeholder-hi="अपना पूरा नाम लिखें" placeholder="Enter your full legal name" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-brand-navy" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="jf_father">Father / Guardian Name *</label>
+            <input type="text" name="Father_Guardian_Name" id="fatherName" required data-placeholder-en="Father's or Guardian's name" data-placeholder-hi="पिता या अभिभावक का नाम" placeholder="Father's or Guardian's name" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-brand-navy" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="jf_mob">Mobile Number *</label>
+            <input type="tel" name="Mobile_Number" id="mobile" required pattern="[0-9]{10}" data-placeholder-en="10-digit mobile number" data-placeholder-hi="10 अंकों का मोबाइल नंबर" placeholder="10-digit mobile number" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-brand-navy" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="jf_wa">WhatsApp Number *</label>
+            <input type="tel" name="WhatsApp_Number" id="whatsapp" required pattern="[0-9]{10}" data-placeholder-en="10-digit WhatsApp number" data-placeholder-hi="10 अंकों का व्हाट्सएप नंबर" placeholder="10-digit WhatsApp number" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-brand-navy" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="jf_email">Email Address *</label>
+            <input type="email" name="Email_Address" id="email" required placeholder="yourname@gmail.com" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-brand-navy" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="jf_dob">Date of Birth *</label>
+            <input type="date" name="Date_of_Birth" id="dob" required class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-brand-navy" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="jf_gen">Gender (Optional)</label>
+            <select name="Gender" id="gender" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm bg-white focus:outline-none focus:border-brand-navy">
+              <option value="Not Specified" data-i18n="jg_0">Prefer not to say</option>
+              <option value="Male" data-i18n="jg_1">Male</option>
+              <option value="Female" data-i18n="jg_2">Female</option>
+              <option value="Other" data-i18n="jg_3">Other</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="jf_city">City / Area *</label>
+            <input type="text" name="City" id="city" required data-placeholder-en="e.g., Danapur, Patna" data-placeholder-hi="जैसे: दानापुर, पटना" placeholder="e.g., Danapur, Patna" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-brand-navy" />
+          </div>
+          <div class="sm:col-span-2">
+            <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="jf_addr">Current Residential Address (with State, District &amp; PIN) *</label>
+            <input type="text" name="Full_Address" id="address" required data-placeholder-en="House/Mohalla, Landmark, District Patna, Bihar - PIN" data-placeholder-hi="मकान/मोहल्ला, लैंडमार्क, जिला पटना, बिहार - पिन कोड" placeholder="House/Mohalla, Landmark, District Patna, Bihar - PIN" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-brand-navy" />
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. Education, Experience & Skills -->
+      <div>
+        <h3 class="text-base sm:text-lg font-extrabold text-brand-navy border-b border-slate-200 pb-2 mb-4" data-i18n="jf_sec3">3. Qualification, Experience &amp; Skills</h3>
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="jf_qual">Highest Qualification *</label>
+            <select name="Qualification" id="qualification" required class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm bg-white focus:outline-none focus:border-brand-navy">
+              <option value="10th / Matriculation" data-i18n="jq_1">10th / Matriculation</option>
+              <option value="12th / Intermediate" data-i18n="jq_2">12th / Intermediate</option>
+              <option value="ITI / Technical Diploma" data-i18n="jq_3">ITI / Technical Diploma</option>
+              <option value="Graduate (BA/BSc/BCom/BBA)" data-i18n="jq_4">Graduate (BA / BSc / BCom / BBA)</option>
+              <option value="Post Graduate" data-i18n="jq_5">Post Graduate</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="jf_pyear">Passing Year *</label>
+            <input type="text" name="Passing_Year" id="passingYear" required data-placeholder-en="e.g., 2022" data-placeholder-hi="जैसे: 2022" placeholder="e.g., 2022" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-brand-navy" />
+          </div>
+          <div class="sm:col-span-2">
+            <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="jf_edudet">Education Details (Board / University / Trade) *</label>
+            <input type="text" name="Education_Details" id="eduDetails" required data-placeholder-en="School/College name, ITI Trade or Degree specialization" data-placeholder-hi="स्कूल/कॉलेज का नाम, आईटीआई ट्रेड या विषय का विवरण" placeholder="School/College name, ITI Trade or Degree specialization" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-brand-navy" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="jf_exptype">Experience Level *</label>
+            <select name="Experience_Type" id="expType" onchange="toggleExpFields()" required class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm bg-white focus:outline-none focus:border-brand-navy">
+              <option value="Fresher" data-i18n="je_1">Fresher</option>
+              <option value="Experienced" data-i18n="je_2">Experienced</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="jf_totexp">Total Work Experience</label>
+            <input type="text" name="Total_Work_Experience" id="totalExp" data-placeholder-en="e.g., Fresher or 2 Years" data-placeholder-hi="जैसे: फ्रेशर या 2 साल" placeholder="e.g., Fresher or 2 Years" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-brand-navy" />
+          </div>
+          <div id="prevCompanyBox" class="hidden">
+            <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="jf_pcomp">Previous Company Name</label>
+            <input type="text" name="Previous_Company" id="prevCompany" data-placeholder-en="Previous employer name" data-placeholder-hi="पिछली कंपनी का नाम" placeholder="Previous employer name" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-brand-navy" />
+          </div>
+          <div id="prevRoleBox" class="hidden">
+            <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="jf_prole">Previous Job Role</label>
+            <input type="text" name="Previous_Job_Role" id="prevRole" data-placeholder-en="Previous designation / duties" data-placeholder-hi="पिछला पद / कार्य" placeholder="Previous designation / duties" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-brand-navy" />
+          </div>
+          <div class="sm:col-span-2">
+            <label class="block text-xs font-bold text-slate-700 mb-1" data-i18n="jf_skills">Key Skills &amp; Assets (Driving License, Own Bike, Tools, etc.) *</label>
+            <input type="text" name="Skills" id="skills" required data-placeholder-en="e.g., Valid Two-Wheeler License, Own Bike, Smartphone, Electrical Tools" data-placeholder-hi="जैसे: ड्राइविंग लाइसेंस, खुद की बाइक, स्मार्टफोन, इलेक्ट्रिकल टूल्स" placeholder="e.g., Valid Two-Wheeler License, Own Bike, Smartphone, Electrical Tools" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-sm focus:outline-none focus:border-brand-navy" />
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. Single Resume Upload (100% Reliable Attachment Delivery) -->
+      <div class="bg-slate-50 p-5 rounded-xl border border-slate-200">
+        <h3 class="text-base sm:text-lg font-extrabold text-brand-navy mb-1" data-i18n="jf_sec4">4. Upload Resume / CV</h3>
+        <p class="text-xs text-slate-500 mb-4" data-i18n="jf_doc_note">Upload your updated <strong>Resume / CV</strong> in PDF or Word format (Max 5 MB). ID Proof &amp; Certificates will be verified during onboarding.</p>
+        
+        <div class="bg-white p-4 rounded-xl border-2 border-dashed border-brand-amber">
+          <label class="block text-xs font-extrabold text-brand-navy mb-1.5" data-i18n="jf_res">Resume / CV (PDF, DOC, DOCX) * [Mandatory]</label>
+          <input type="file" name="attachment" id="resumeFile" accept=".pdf,.doc,.docx" required onchange="validateFileSize(this)" class="w-full text-xs text-slate-600 file:mr-3 file:py-2 file:px-4 file:rounded-lg file:border-0 file:text-xs file:font-bold file:bg-brand-navy file:text-white hover:file:bg-brand-slate cursor-pointer" />
+        </div>
+      </div>
+
+      <!-- 5. Formal Legal Declaration -->
+      <div class="bg-slate-50 border border-slate-300 rounded-xl p-4">
+        <label class="flex items-start gap-3 cursor-pointer">
+          <input type="checkbox" name="Legal_Declaration" id="legalConsent" value="ACCEPTED - Candidate agreed to Anti-Fraud, Verification & Legal Action Terms" required class="mt-1 w-5 h-5 rounded border-slate-400 text-brand-navy focus:ring-brand-navy shrink-0 cursor-pointer" />
+          <span class="text-xs sm:text-sm text-slate-700 leading-relaxed" data-i18n="jf_decl">
+            <strong class="text-brand-navy">Declaration &amp; Anti-Fraud Policy:</strong> I hereby declare that all information and documents submitted in this application are true, complete, and genuine to the best of my knowledge. I understand that any misrepresentation, falsification of records, fraud, theft, or unlawful conduct during recruitment or employment will result in immediate termination and authorizes <strong>SevaDeep Services</strong> to initiate appropriate legal and police action against me. *
+          </span>
+        </label>
+      </div>
+
+      <!-- Single Clean Submit Button + Optional WhatsApp Alert -->
+      <div class="pt-2 space-y-3">
+        <label class="flex items-center gap-2 text-xs text-slate-600 cursor-pointer">
+          <input type="checkbox" id="jobAlsoWa" class="rounded border-slate-300 text-brand-navy focus:ring-brand-navy" />
+          <span data-i18n="jf_alsowa">Also notify HR on WhatsApp after submitting Resume to Gmail</span>
+        </label>
+
+        <button type="button" id="jobSubmitBtn" onclick="handleJobApplication()" class="w-full py-4 px-6 rounded-xl bg-brand-navy hover:bg-brand-slate text-white font-bold text-sm sm:text-base shadow-lg transition flex items-center justify-center gap-2" data-i18n="jf_submit">
+          Submit Application &amp; Upload Resume →
+        </button>
+      </div>
+
+    </form>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- VIEW 5: CONTACT US & LOCATION                                         -->
+  <!-- ===================================================================== -->
+  <section id="view-contact" class="view-section hidden py-12 sm:py-16 px-4 max-w-5xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-10">
+      <span class="text-xs font-extrabold uppercase tracking-widest text-brand-amber" data-i18n="cnt_tag">Get In Touch</span>
+      <h1 class="text-3xl sm:text-4xl font-extrabold text-brand-navy mt-1" data-i18n="cnt_title">Contact Us &amp; Office Location</h1>
+      <p class="text-slate-600 text-sm sm:text-base mt-2" data-i18n="cnt_desc">
+        Reach out to our Danapur operations desk 24/7 for service bookings, corporate manpower inquiries, or recruitment support.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-5">
+        <h2 class="text-xl font-extrabold text-brand-navy border-b border-slate-100 pb-3" data-i18n="cnt_box1">Direct Contact Details</h2>
+        <div class="space-y-4 text-sm text-slate-700">
+          <div>
+            <p class="text-xs font-bold uppercase text-slate-400" data-i18n="cnt_md">Managing Director / Founder</p>
+            <p class="font-bold text-brand-navy text-base">Deepak Kumar</p>
+          </div>
+          <div>
+            <p class="text-xs font-bold uppercase text-slate-400" data-i18n="cnt_help">24/7 Helpline &amp; WhatsApp</p>
+            <p class="font-bold text-base"><a href="tel:+918579920667" class="text-brand-navy hover:text-brand-amber">+91 85799 20667</a></p>
+          </div>
+          <div>
+            <p class="text-xs font-bold uppercase text-slate-400" data-i18n="cnt_mail">Official Email</p>
+            <p class="font-bold text-base"><a href="mailto:sevadeepservices@gmail.com" class="text-brand-navy hover:text-brand-amber">sevadeepservices@gmail.com</a></p>
+          </div>
+          <div>
+            <p class="text-xs font-bold uppercase text-slate-400" data-i18n="cnt_hrs">Operating Hours</p>
+            <p class="font-semibold text-emerald-700" data-i18n="cnt_hrs_val">Open 24 Hours • Monday to Sunday</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-sm flex flex-col justify-between space-y-6">
+        <div class="space-y-4">
+          <h2 class="text-xl font-extrabold text-brand-navy border-b border-slate-100 pb-3" data-i18n="cnt_box2">Head Office Location</h2>
+          <p class="text-sm text-slate-700 leading-relaxed" data-i18n="cnt_addr">
+            <strong>SevaDeep Services</strong><br />
+            New Mainpura, Danapur Cantonment,<br />
+            Saguna More (Near Sapt Devi Mandir),<br />
+            Patna, Bihar — India
+          </p>
+          <p class="text-xs text-slate-500" data-i18n="cnt_cov">
+            Service Coverage: Danapur Cantt, Saguna More, Bailey Road, Khagaul, Gola Road, and Central Patna.
+          </p>
+        </div>
+        <div class="flex flex-col sm:flex-row gap-3 pt-2">
+          <a href="tel:+918579920667" class="flex-1 text-center py-3 rounded-xl bg-brand-navy hover:bg-brand-slate text-white font-bold text-sm transition" data-i18n="cnt_call">Call Now</a>
+          <a href="https://wa.me/918579920667" target="_blank" rel="noopener" class="flex-1 text-center py-3 rounded-xl bg-brand-whatsapp hover:bg-brand-whatsappDark text-white font-bold text-sm transition" data-i18n="cnt_wa">WhatsApp Chat</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GLOBAL CLEAN FOOTER -->
+  <footer class="bg-brand-navy text-slate-300 pt-12 pb-8 px-4 mt-12 border-t border-white/10">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-8 pb-8 border-b border-white/10 text-sm">
+      <div>
+        <span class="text-xl font-extrabold text-white">Seva<span class="text-brand-amber">Deep</span> Services</span>
+        <p class="text-slate-400 mt-2 leading-relaxed text-xs sm:text-sm" data-i18n="ft_desc">
+          Founded by <strong class="text-white">Deepak Kumar</strong>. Trusted 24/7 Local Assistance Starting from ₹49, Facility Management &amp; Workforce Recruitment in Danapur and Patna.
+        </p>
+        <p class="text-xs text-slate-300 mt-3">
+          Official Google Site: <a href="https://sites.google.com/view/sevadeepservices/home" target="_blank" rel="noopener" class="text-amber-300 underline hover:text-white">sites.google.com/view/sevadeepservices</a>
+        </p>
+      </div>
+      <div class="space-y-1.5">
+        <h4 class="text-white font-bold mb-2" data-i18n="ft_nav">Quick Navigation</h4>
+        <div class="flex flex-wrap gap-x-4 gap-y-1 text-xs sm:text-sm">
+          <button type="button" onclick="switchView('home')" class="hover:text-white" data-i18n="nav_home">Home</button>
+          <button type="button" onclick="switchView('services')" class="hover:text-white" data-i18n="nav_services">Services (₹49+)</button>
+          <button type="button" onclick="switchView('about')" class="hover:text-white" data-i18n="nav_about">About Us</button>
+          <button type="button" onclick="switchView('careers')" class="hover:text-white" data-i18n="nav_careers">Careers / Jobs</button>
+          <button type="button" onclick="switchView('contact')" class="hover:text-white" data-i18n="nav_contact">Contact Us</button>
+        </div>
+      </div>
+      <div class="space-y-1 text-xs sm:text-sm">
+        <h4 class="text-white font-bold mb-2" data-i18n="ft_addr_t">Office Address</h4>
+        <p class="text-slate-400" data-i18n="ft_addr">New Mainpura, Danapur Cantt, Saguna More (Near Sapt Devi Mandir), Patna, Bihar</p>
+        <p class="text-amber-300 font-semibold pt-1">+91 85799 20667 • sevadeepservices@gmail.com</p>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400 gap-2">
+      <p>© 2026 SevaDeep Services. All Rights Reserved.</p>
+      <p>Danapur • Saguna More • Patna, Bihar</p>
+    </div>
+  </footer>
+
+  <!-- MOBILE STICKY BOTTOM BAR -->
+  <div class="fixed bottom-0 inset-x-0 z-50 md:hidden bg-white border-t border-slate-200 p-2 grid grid-cols-2 gap-2 shadow-lg">
+    <a href="tel:+918579920667" class="flex items-center justify-center py-2.5 rounded-xl bg-brand-navy text-white font-bold text-xs" data-i18n="mob_call">Call Helpline</a>
+    <button type="button" onclick="switchView('careers')" class="flex items-center justify-center py-2.5 rounded-xl bg-brand-amber text-white font-bold text-xs" data-i18n="mob_apply">Job Seeker Portal</button>
+  </div>
+
+  <!-- COMPLETE BILINGUAL ENGINE & INSTANT AJAX FORM HANDLERS -->
+  <script>
+    const translations = {
+      en: {
+        top_bar: "24/7 Local Assistance Starting from ₹49 • Danapur & Patna",
+        brand_sub: "Services • Patna",
+        nav_home: "Home",
+        nav_services: "Services (₹49+)",
+        nav_about: "About Us",
+        nav_careers: "Careers / Jobs",
+        nav_contact: "Contact Us",
+        mob_careers: "Job Seeker Portal (Apply Online)",
+        hero_loc: "Danapur Cantt • Saguna More • Patna",
+        hero_price_badge: "Services Starting from ₹49",
+        hero_title: 'Reliable Local Workforce &amp; <span class="text-brand-amber">On-Demand Assistance</span> Starting at ₹49',
+        hero_subtitle: "From quick bike pickup-drop and document delivery to home & office management, certified electricians, plumbers, and senior citizen care — SevaDeep Services delivers trusted help 24/7.",
+        hero_cta_services: "Explore All 7 Services (₹49+) →",
+        hero_cta_careers: "Job Seeker? Apply Here",
+        stat_1: "Affordable Starting Rate",
+        stat_2: "Round-the-Clock Dispatch",
+        stat_3_num: "Verified",
+        stat_3: "Local Patna Workforce",
+        book_tag: "Customer Booking Desk",
+        book_title: "Book a Service Now",
+        badge_49: "Starts ₹49",
+        book_desc: "Select your required service and area for immediate dispatch.",
+        book_thanks_title: "Service Request Received",
+        book_thanks_desc: "Thank you! Our Danapur operations team has received your request and will contact you shortly.",
+        book_another: "Submit Another Request",
+        lbl_cust_name: "Full Name *",
+        lbl_cust_phone: "Mobile / WhatsApp Number *",
+        lbl_cust_service: "Select Service Required *",
+        opt_s1: "1. Bike Pickup & Drop (Starts ₹49)",
+        opt_s2: "2. Parcel & Document Delivery (Starts ₹49)",
+        opt_s3: "3. Wedding & Event Management Staff",
+        opt_s4: "4. Home & Office Management (Shifting, Attendant & Cleaning)",
+        opt_s5: "5. Electrician & Plumber Services",
+        opt_s6: "6. Shopping & Medicine Delivery (Starts ₹49)",
+        opt_s7: "7. Senior Citizen Care & Hospital Assistance",
+        lbl_cust_area: "Service Location / Area *",
+        lbl_cust_note: "Requirement Details & Preferred Time (Optional)",
+        chk_also_wa: "Also send instant copy on WhatsApp for faster dispatch",
+        btn_submit_booking: "Confirm Service Request →",
+        sec_srv_tag: "Our Core Capabilities",
+        sec_srv_title: "7 Specialized Local Services",
+        view_all_srv: "View All Services & Rates →",
+        hp_s1_t: "Bike Pickup & Drop",
+        hp_s1_d: "Safe, punctual two-wheeler commute across Danapur, Saguna More & Patna.",
+        hp_s2_t: "Parcel & Document Delivery",
+        hp_s2_d: "Same-day secure handover of urgent files, keys, parcels & medicines.",
+        hp_s3_t: "Home & Office Management",
+        hp_s3_d: "Trained staff for shifting, attendant duties, deep cleaning & event logistics.",
+        hp_s4_t: "Senior Citizen Care",
+        hp_s4_d: "Respectful, trustworthy attendants for hospital visits, banking & daily support.",
+        home_career_tag: "Separate Job Seeker Portal",
+        home_career_title: "Looking for Work in Patna & Danapur?",
+        home_career_desc: "Join our verified team of Riders, Delivery Executives, Electricians, Plumbers, Cleaners, and Field Attendants. Open our dedicated Careers portal to upload your Resume.",
+        home_career_btn: "Go to Careers Portal →",
+        srv_dir_tag: "Services Starting from ₹49",
+        srv_page_title: "Our 7 Core Services in Danapur & Patna",
+        srv_page_desc: "Select any service below to pre-fill your booking request. Transparent pricing starting at ₹49, background-verified staff, and 24/7 availability.",
+        btn_book_srv: "Book Service →",
+        s1_title: "1. Bike Pickup & Drop",
+        s1_desc: "Safe, timely two-wheeler pickup and drop service across Danapur Cantt, Saguna More, Danapur Station, Bailey Road, and Patna city.",
+        s1_sub: "Point-to-Point Commute",
+        s2_title: "2. Parcel & Document Delivery",
+        s2_desc: "Dedicated same-day courier for confidential office documents, keys, tiffins, and urgent parcels anywhere in Patna with direct handover confirmation.",
+        s2_sub: "Same-Day Express",
+        s3_title: "3. Wedding & Event Management Staff",
+        s3_desc: "Disciplined event helpers for guest hospitality, market errands, venue coordination, serving assistance, and post-event cleanup.",
+        s3_sub: "Shift / Full-Day Crew",
+        s4_title: "4. Home & Office Management",
+        s4_desc: "Complete facility support including <strong>House/Office Shifting</strong>, trained <strong>Office/Home Attendants</strong>, heavy furniture handling, and professional <strong>Deep Cleaning</strong>.",
+        s4_sub: "Shifting • Attendant • Cleaning",
+        s5_title: "5. Electrician & Plumber Services",
+        s5_desc: "Skilled technicians for electrical repairs (switches, fans, inverters, wiring) and plumbing maintenance (tap fittings, pipe leaks, tank connections).",
+        s5_sub: "On-Call Maintenance",
+        s6_title: "6. Shopping & Medicine Delivery",
+        s6_desc: "Prompt doorstep delivery of prescription medicines from pharmacies, daily groceries, fresh produce, and household essentials.",
+        s6_sub: "Urgent Doorstep Runner",
+        s7_tag: "Dedicated Elder & Medical Support",
+        s7_title: "7. Senior Citizen Care & Hospital Assistance",
+        s7_desc: "Compassionate, background-verified attendants to accompany elderly family members for hospital OPD visits, diagnostic tests, pharmacy queues, bank documentation, and day-to-day personal assistance.",
+        s7_btn: "Book Care Assistance →",
+        abt_role: "Founder & Managing Director",
+        abt_quote: '"Our mission is to build Patna\'s most dependable local service network—where every household gets verified, respectful assistance starting at just ₹49, and hardworking local youth earn dignified employment."',
+        abt_tag: "About SevaDeep Services",
+        abt_title: "Organized Local Manpower & Essential Services for Patna",
+        abt_desc: "Established in Danapur Cantt (Saguna More), <strong>SevaDeep Services</strong> bridges the gap between busy urban households and reliable, verified local workers. Whether you need immediate logistics support, skilled home maintenance, office management staff, or compassionate elder care, our operations desk coordinates every task end-to-end.",
+        abt_p1: "✓ Identity-Verified Field Staff",
+        abt_p2: "✓ Affordable Rates Starting ₹49",
+        abt_p3: "✓ 24/7 Dispatch Availability",
+        abt_p4: "✓ Direct Founder Accountability",
+        back_cust: "← Back to Customer Services",
+        job_only_tag: "Job Seeker Portal",
+        car_badge: "SevaDeep Recruitment Portal",
+        car_title: "Apply for Job Opportunities",
+        car_subtitle: "Complete the application form below and upload your Resume / CV. Only your Resume is mandatory; additional certificates will be verified during onboarding.",
+        job_thx_t: "Application Submitted Successfully",
+        job_thx_id: "Reference Application ID:",
+        job_thx_d: "Thank you for applying to <strong>SevaDeep Services</strong>. Our recruitment team will review your Resume and contact you for verification and onboarding.",
+        job_thx_btn: "Submit Another Application",
+        jf_sec1: "1. Position & Job Type",
+        jf_pos: "Applying For Position *",
+        jp_1: "Bike Rider (Pickup & Drop)",
+        jp_2: "Parcel & Medicine Delivery Executive",
+        jp_3: "Home & Office Management (Shifting / Attendant / Cleaning)",
+        jp_4: "Electrician",
+        jp_5: "Plumber",
+        jp_6: "Wedding & Event Management Staff",
+        jp_7: "Senior Citizen Care Attendant",
+        jp_8: "Field Supervisor / Coordinator",
+        jf_jtype: "Job Type Preference *",
+        jt_1: "Full-Time",
+        jt_2: "Part-Time",
+        jt_3: "Shift / On-Call Basis",
+        jt_4: "Weekend / Event Basis",
+        jf_loc: "Preferred Work Location *",
+        jf_join: "Joining Availability *",
+        ja_1: "Immediate",
+        ja_2: "Within 3 Days",
+        ja_3: "Within 7 Days",
+        ja_4: "Within 15 Days",
+        jf_sal: "Expected Monthly Salary (₹) *",
+        jf_sec2: "2. Personal Information",
+        jf_name: "Full Name *",
+        jf_father: "Father / Guardian Name *",
+        jf_mob: "Mobile Number *",
+        jf_wa: "WhatsApp Number *",
+        jf_email: "Email Address *",
+        jf_dob: "Date of Birth *",
+        jf_gen: "Gender (Optional)",
+        jg_0: "Prefer not to say",
+        jg_1: "Male",
+        jg_2: "Female",
+        jg_3: "Other",
+        jf_city: "City / Area *",
+        jf_addr: "Current Residential Address (with State, District & PIN) *",
+        jf_sec3: "3. Qualification, Experience & Skills",
+        jf_qual: "Highest Qualification *",
+        jq_1: "10th / Matriculation",
+        jq_2: "12th / Intermediate",
+        jq_3: "ITI / Technical Diploma",
+        jq_4: "Graduate (BA / BSc / BCom / BBA)",
+        jq_5: "Post Graduate",
+        jf_pyear: "Passing Year *",
+        jf_edudet: "Education Details (Board / University / Trade) *",
+        jf_exptype: "Experience Level *",
+        je_1: "Fresher",
+        je_2: "Experienced",
+        jf_totexp: "Total Work Experience",
+        jf_pcomp: "Previous Company Name",
+        jf_prole: "Previous Job Role",
+        jf_skills: "Key Skills & Assets (Driving License, Own Bike, Tools, etc.) *",
+        jf_sec4: "4. Upload Resume / CV",
+        jf_doc_note: "Upload your updated <strong>Resume / CV</strong> in PDF or Word format (Max 5 MB). ID Proof &amp; Certificates will be verified during onboarding.",
+        jf_res: "Resume / CV (PDF, DOC, DOCX) * [Mandatory]",
+        jf_decl: '<strong class="text-brand-navy">Declaration &amp; Anti-Fraud Policy:</strong> I hereby declare that all information and documents submitted in this application are true, complete, and genuine to the best of my knowledge. I understand that any misrepresentation, falsification of records, fraud, theft, or unlawful conduct during recruitment or employment will result in immediate termination and authorizes <strong>SevaDeep Services</strong> to initiate appropriate legal and police action against me. *',
+        jf_alsowa: "Also notify HR on WhatsApp after submitting Resume to Gmail",
+        jf_submit: "Submit Application & Upload Resume →",
+        cnt_tag: "Get In Touch",
+        cnt_title: "Contact Us & Office Location",
+        cnt_desc: "Reach out to our Danapur operations desk 24/7 for service bookings, corporate manpower inquiries, or recruitment support.",
+        cnt_box1: "Direct Contact Details",
+        cnt_md: "Managing Director / Founder",
+        cnt_help: "24/7 Helpline & WhatsApp",
+        cnt_mail: "Official Email",
+        cnt_hrs: "Operating Hours",
+        cnt_hrs_val: "Open 24 Hours • Monday to Sunday",
+        cnt_box2: "Head Office Location",
+        cnt_addr: "<strong>SevaDeep Services</strong><br />New Mainpura, Danapur Cantonment,<br />Saguna More (Near Sapt Devi Mandir),<br />Patna, Bihar — India",
+        cnt_cov: "Service Coverage: Danapur Cantt, Saguna More, Bailey Road, Khagaul, Gola Road, and Central Patna.",
+        cnt_call: "Call Now",
+        cnt_wa: "WhatsApp Chat",
+        ft_desc: 'Founded by <strong class="text-white">Deepak Kumar</strong>. Trusted 24/7 Local Assistance Starting from ₹49, Facility Management &amp; Workforce Recruitment in Danapur and Patna.',
+        ft_nav: "Quick Navigation",
+        ft_addr_t: "Office Address",
+        ft_addr: "New Mainpura, Danapur Cantt, Saguna More (Near Sapt Devi Mandir), Patna, Bihar",
+        mob_call: "Call Helpline",
+        mob_apply: "Job Seeker Portal"
+      },
+      hi: {
+        top_bar: "24/7 लोकल सहायता सेवा मात्र ₹49 से शुरू • दानापुर एवं पटना",
+        brand_sub: "सेवाएं • पटना",
+        nav_home: "होम",
+        nav_services: "सेवाएं (₹49+)",
+        nav_about: "हमारे बारे में",
+        nav_careers: "नौकरी / Careers",
+        nav_contact: "संपर्क करें",
+        mob_careers: "नौकरी पोर्टल (ऑनलाइन आवेदन करें)",
+        hero_loc: "दानापुर कैंट • सगुना मोड़ • पटना",
+        hero_price_badge: "सेवाएं मात्र ₹49 से शुरू",
+        hero_title: 'पटना में भरोसेमंद लोकल स्टाफ और <span class="text-brand-amber">ऑन-डिमांड सहायता</span> मात्र ₹49 से शुरू',
+        hero_subtitle: "बाइक पिकअप-ड्रॉप, ज़रूरी पार्सल डिलीवरी, होम एवं ऑफिस मैनेजमेंट (शिफ्टिंग, अटेंडेंट, क्लीनिंग), इलेक्ट्रीशियन-प्लंबर से लेकर वरिष्ठ नागरिक सहायता तक — SevaDeep Services 24 घंटे उपलब्ध है।",
+        hero_cta_services: "सभी 7 सेवाएं देखें (₹49+) →",
+        hero_cta_careers: "नौकरी चाहिए? यहाँ आवेदन करें",
+        stat_1: "किफायती शुरुआती दर",
+        stat_2: "24 घंटे त्वरित सेवा",
+        stat_3_num: "सत्यापित",
+        stat_3: "पटना की लोकल टीम",
+        book_tag: "ग्राहक बुकिंग डेस्क",
+        book_title: "अभी सेवा बुक करें",
+        badge_49: "₹49 से शुरू",
+        book_desc: "तुरंत सहायता के लिए अपनी आवश्यक सेवा और क्षेत्र चुनें।",
+        book_thanks_title: "आपका अनुरोध प्राप्त हो गया है",
+        book_thanks_desc: "धन्यवाद! हमारी दानापुर टीम को आपकी बुकिंग मिल गई है और जल्द ही आपसे संपर्क किया जाएगा।",
+        book_another: "नई बुकिंग करें",
+        lbl_cust_name: "पूरा नाम *",
+        lbl_cust_phone: "मोबाइल / व्हाट्सएप नंबर *",
+        lbl_cust_service: "कौन-सी सेवा चाहिए? *",
+        opt_s1: "1. बाइक पिकअप और ड्रॉप (₹49 से शुरू)",
+        opt_s2: "2. पार्सल और दस्तावेज़ डिलीवरी (₹49 से शुरू)",
+        opt_s3: "3. शादी और इवेंट मैनेजमेंट स्टाफ",
+        opt_s4: "4. होम और ऑफिस मैनेजमेंट (शिफ्टिंग, अटेंडेंट और क्लीनिंग)",
+        opt_s5: "5. इलेक्ट्रीशियन और प्लंबर सेवाएं",
+        opt_s6: "6. शॉपिंग और दवा डिलीवरी (₹49 से शुरू)",
+        opt_s7: "7. वरिष्ठ नागरिक देखभाल एवं अस्पताल सहायता",
+        lbl_cust_area: "सेवा का स्थान / पता *",
+        lbl_cust_note: "काम का विवरण और पसंदीदा समय (वैकल्पिक)",
+        chk_also_wa: "तेज़ प्रतिक्रिया के लिए व्हाट्सएप पर भी कॉपी भेजें",
+        btn_submit_booking: "सर्विस बुकिंग कन्फर्म करें →",
+        sec_srv_tag: "हमारी प्रमुख क्षमताएं",
+        sec_srv_title: "7 विशेष लोकल सेवाएं",
+        view_all_srv: "सभी सेवाएं और दरें देखें →",
+        hp_s1_t: "बाइक पिकअप और ड्रॉप",
+        hp_s1_d: "दानापुर, सगुना मोड़ और पूरे पटना में सुरक्षित एवं समय पर बाइक यात्रा सेवा।",
+        hp_s2_t: "पार्सल और दस्तावेज़ डिलीवरी",
+        hp_s2_d: "ज़रूरी फाइलें, चाबी, टिफिन और पार्सल की उसी दिन सुरक्षित डिलीवरी।",
+        hp_s3_t: "होम और ऑफिस मैनेजमेंट",
+        hp_s3_d: "शिफ्टिंग, अटेंडेंट ड्यूटी, डीप क्लीनिंग और इवेंट व्यवस्था के लिए प्रशिक्षित स्टाफ।",
+        hp_s4_t: "वरिष्ठ नागरिक देखभाल",
+        hp_s4_d: "अस्पताल विज़िट, बैंकिंग और दैनिक कार्यों में मदद के लिए भरोसेमंद सहायक।",
+        home_career_tag: "अलग जॉब सीकर पोर्टल",
+        home_career_title: "पटना और दानापुर में काम की तलाश है?",
+        home_career_desc: "बाइक राइडर, डिलीवरी एग्जीक्यूटिव, इलेक्ट्रीशियन, प्लंबर, क्लीनिंग और फील्ड अटेंडेंट के रूप में हमारी टीम से जुड़ें। अपना Resume अपलोड करने के लिए करियर पोर्टल खोलें।",
+        home_career_btn: "करियर पोर्टल पर जाएं →",
+        srv_dir_tag: "सेवाएं मात्र ₹49 से शुरू",
+        srv_page_title: "दानापुर और पटना में हमारी 7 प्रमुख सेवाएं",
+        srv_page_desc: "नीचे दी गई किसी भी सेवा को चुनकर सीधे बुकिंग फॉर्म भरें। ₹49 से शुरू होने वाली पारदर्शी दरें, सत्यापित स्टाफ और 24/7 उपलब्धता।",
+        btn_book_srv: "सेवा बुक करें →",
+        s1_title: "1. बाइक पिकअप और ड्रॉप (Bike Pickup & Drop)",
+        s1_desc: "दानापुर कैंट, सगुना मोड़, दानापुर स्टेशन, बेली रोड और पटना शहर में कहीं भी सुरक्षित और समय पर टू-व्हीलर पिकअप एवं ड्रॉप सुविधा।",
+        s1_sub: "त्वरित यात्रा सेवा",
+        s2_title: "2. पार्सल और दस्तावेज़ डिलीवरी",
+        s2_desc: "गोपनीय ऑफिस दस्तावेज़, चाबी, टिफिन और ज़रूरी पार्सल को पटना में कहीं भी उसी दिन सुरक्षित पहुँचाने की समर्पित सेवा।",
+        s2_sub: "सेम-डे एक्सप्रेस डिलीवरी",
+        s3_title: "3. शादी और इवेंट मैनेजमेंट स्टाफ",
+        s3_desc: "मेहमानों के स्वागत, बाज़ार के कार्यों, वेन्यू समन्वय, सर्विंग सहायता और कार्यक्रम के बाद सफाई के लिए अनुशासित इवेंट हेल्पर्स।",
+        s3_sub: "शिफ्ट / फुल-डे टीम",
+        s4_title: "4. होम और ऑफिस मैनेजमेंट",
+        s4_desc: "संपूर्ण सुविधा प्रबंधन जिसमें <strong>घर/ऑफिस शिफ्टिंग</strong>, प्रशिक्षित <strong>ऑफिस/होम अटेंडेंट</strong>, भारी सामान की व्यवस्था और प्रोफेशनल <strong>डीप क्लीनिंग</strong> शामिल है।",
+        s4_sub: "शिफ्टिंग • अटेंडेंट • क्लीनिंग",
+        s5_title: "5. इलेक्ट्रीशियन और प्लंबर सेवाएं",
+        s5_desc: "बिजली की मरम्मत (स्विच, पंखा, इन्वर्टर, वायरिंग) और प्लंबिंग (नल फिटिंग, पाइप लीकेज, टंकी कनेक्शन) के लिए कुशल तकनीशियन।",
+        s5_sub: "ऑन-कॉल मेंटेनेंस",
+        s6_title: "6. शॉपिंग और दवा डिलीवरी",
+        s6_desc: "मेडिकल स्टोर से ज़रूरी दवाइयां, रोज़मर्रा का किराना, ताज़ी सब्ज़ियां और घरेलू सामान सीधे आपके दरवाज़े तक।",
+        s6_sub: "त्वरित डोरस्टेप डिलीवरी",
+        s7_tag: "समर्पित वरिष्ठ नागरिक एवं चिकित्सा सहायता",
+        s7_title: "7. वरिष्ठ नागरिक देखभाल एवं अस्पताल सहायता",
+        s7_desc: "परिवार के वरिष्ठ सदस्यों के साथ अस्पताल ओपीडी विज़िट, जांच, दवा की कतार, बैंक दस्तावेज़ और दैनिक कार्यों में सहयोग के लिए संवेदनशील एवं सत्यापित सहायक।",
+        s7_btn: "सहायता बुक करें →",
+        abt_role: "संस्थापक एवं प्रबंध निदेशक",
+        abt_quote: '"हमारा उद्देश्य पटना का सबसे भरोसेमंद लोकल सर्विस नेटवर्क बनाना है—जहाँ हर परिवार को मात्र ₹49 से शुरू होने वाली सत्यापित और सम्मानजनक सहायता मिले, और मेहनती युवाओं को सम्मानजनक रोज़गार प्राप्त हो।"',
+        abt_tag: "SevaDeep Services के बारे में",
+        abt_title: "पटना के लिए संगठित लोकल मैनपावर और आवश्यक सेवाएं",
+        abt_desc: "दानापुर कैंट (सगुना मोड़) में स्थापित <strong>SevaDeep Services</strong> व्यस्त परिवारों और सत्यापित लोकल कर्मियों के बीच एक भरोसेमंद सेतु है। चाहे आपको लॉजिस्टिक्स सहायता चाहिए, कुशल घरेलू मरम्मत, ऑफिस मैनेजमेंट स्टाफ या वरिष्ठ नागरिक देखभाल—हमारा ऑपरेशंस डेस्क हर कार्य को पूरी ज़िम्मेदारी से पूरा करता है।",
+        abt_p1: "✓ पहचान-सत्यापित फील्ड स्टाफ",
+        abt_p2: "✓ किफायती दरें मात्र ₹49 से शुरू",
+        abt_p3: "✓ 24/7 सेवा उपलब्धता",
+        abt_p4: "✓ संस्थापक की सीधी ज़िम्मेदारी",
+        back_cust: "← ग्राहक सेवाओं पर वापस जाएं",
+        job_only_tag: "जॉब सीकर पोर्टल",
+        car_badge: "SevaDeep भर्ती पोर्टल",
+        car_title: "नौकरी के अवसरों के लिए आवेदन करें",
+        car_subtitle: "नीचे दिया गया आवेदन फॉर्म भरें और अपना Resume / CV अपलोड करें। अभी केवल Resume अनिवार्य है; अन्य दस्तावेज़ जॉइनिंग के समय लिए जाएंगे।",
+        job_thx_t: "आवेदन सफलतापूर्वक जमा हो गया है",
+        job_thx_id: "आवेदन संदर्भ संख्या (Application ID):",
+        job_thx_d: "<strong>SevaDeep Services</strong> में आवेदन करने के लिए धन्यवाद। हमारी भर्ती टीम आपके Resume की समीक्षा करेगी और सत्यापन के लिए आपसे संपर्क करेगी।",
+        job_thx_btn: "नया आवेदन भरें",
+        jf_sec1: "1. पद और नौकरी का प्रकार",
+        jf_pos: "किस पद के लिए आवेदन कर रहे हैं? *",
+        jp_1: "बाइक राइडर (पिकअप और ड्रॉप)",
+        jp_2: "पार्सल और दवा डिलीवरी एग्जीक्यूटिव",
+        jp_3: "होम और ऑफिस मैनेजमेंट (शिफ्टिंग / अटेंडेंट / क्लीनिंग)",
+        jp_4: "इलेक्ट्रीशियन",
+        jp_5: "प्लंबर",
+        jp_6: "शादी और इवेंट मैनेजमेंट स्टाफ",
+        jp_7: "वरिष्ठ नागरिक देखभाल सहायक (Senior Citizen Care Attendant)",
+        jp_8: "फील्ड सुपरवाइजर / कोऑर्डिनेटर",
+        jf_jtype: "नौकरी का प्रकार (Job Type) *",
+        jt_1: "फुल-टाइम (Full-Time)",
+        jt_2: "पार्ट-टाइम (Part-Time)",
+        jt_3: "शिफ्ट / ऑन-कॉल आधार पर",
+        jt_4: "वीकेंड / इवेंट आधार पर",
+        jf_loc: "पसंदीदा कार्य क्षेत्र (Location) *",
+        jf_join: "जॉइनिंग उपलब्धता *",
+        ja_1: "तुरंत (Immediate)",
+        ja_2: "3 दिनों के भीतर",
+        ja_3: "7 दिनों के भीतर",
+        ja_4: "15 दिनों के भीतर",
+        jf_sal: "अपेक्षित मासिक वेतन (₹) *",
+        jf_sec2: "2. व्यक्तिगत जानकारी",
+        jf_name: "पूरा नाम *",
+        jf_father: "पिता / अभिभावक का नाम *",
+        jf_mob: "मोबाइल नंबर *",
+        jf_wa: "व्हाट्सएप नंबर *",
+        jf_email: "ईमेल पता *",
+        jf_dob: "जन्म तिथि *",
+        jf_gen: "लिंग (वैकल्पिक)",
+        jg_0: "नहीं बताना चाहते",
+        jg_1: "पुरुष (Male)",
+        jg_2: "महिला (Female)",
+        jg_3: "अन्य (Other)",
+        jf_city: "शहर / क्षेत्र *",
+        jf_addr: "वर्तमान आवासीय पता (राज्य, जिला और पिन कोड सहित) *",
+        jf_sec3: "3. योग्यता, अनुभव और कौशल",
+        jf_qual: "उच्चतम शैक्षणिक योग्यता *",
+        jq_1: "10वीं / मैट्रिक",
+        jq_2: "12वीं / इंटरमीडिएट",
+        jq_3: "आईटीआई / तकनीकी डिप्लोमा",
+        jq_4: "स्नातक (BA / BSc / BCom / BBA)",
+        jq_5: "परास्नातक (Post Graduate)",
+        jf_pyear: "उत्तीर्ण वर्ष *",
+        jf_edudet: "शिक्षा विवरण (बोर्ड / विश्वविद्यालय / ट्रेड) *",
+        jf_exptype: "अनुभव स्तर *",
+        je_1: "फ्रेशर (Fresher)",
+        je_2: "अनुभवी (Experienced)",
+        jf_totexp: "कुल कार्य अनुभव",
+        jf_pcomp: "पिछली कंपनी का नाम",
+        jf_prole: "पिछला पद / कार्य भूमिका",
+        jf_skills: "प्रमुख कौशल और संसाधन (ड्राइविंग लाइसेंस, खुद की बाइक, टूल्स आदि) *",
+        jf_sec4: "4. रिज्यूमे अपलोड करें (Resume / CV)",
+        jf_doc_note: "अपना अपडेटेड <strong>Resume / CV</strong> PDF या Word फॉर्मेट में अपलोड करें (अधिकतम 5 MB)। पहचान पत्र और प्रमाणपत्र जॉइनिंग के समय सत्यापित किए जाएंगे।",
+        jf_res: "रिज्यूमे / सीवी (PDF, DOC, DOCX) * [अनिवार्य]",
+        jf_decl: '<strong class="text-brand-navy">घोषणा एवं धोखाधड़ी-रोधी नीति (Declaration):</strong> मैं एतद्द्वारा घोषणा करता/करती हूँ कि इस आवेदन में दी गई सभी जानकारियाँ और दस्तावेज़ मेरी जानकारी के अनुसार पूर्णतः सत्य और वास्तविक हैं। मैं समझता/समझती हूँ कि भर्ती या रोजगार के दौरान किसी भी प्रकार की गलत जानकारी, दस्तावेज़ों में हेराफेरी, धोखाधड़ी, चोरी या गैर-कानूनी आचरण पाए जाने पर मेरी सेवा तत्काल समाप्त कर दी जाएगी और <strong>SevaDeep Services</strong> को मेरे विरुद्ध उचित कानूनी एवं पुलिस कार्रवाई करने का पूर्ण अधिकार होगा। *',
+        jf_alsowa: "Gmail पर Resume भेजने के बाद HR को WhatsApp पर भी सूचित करें",
+        jf_submit: "आवेदन जमा करें और Resume अपलोड करें →",
+        cnt_tag: "संपर्क करें",
+        cnt_title: "संपर्क विवरण और कार्यालय का पता",
+        cnt_desc: "सर्विस बुकिंग, कॉर्पोरेट मैनपावर पूछताछ या भर्ती सहायता के लिए हमारे दानापुर ऑपरेशंस डेस्क से 24/7 संपर्क करें।",
+        cnt_box1: "सीधा संपर्क विवरण",
+        cnt_md: "प्रबंध निदेशक / संस्थापक",
+        cnt_help: "24/7 हेल्पलाइन और व्हाट्सएप",
+        cnt_mail: "आधिकारिक ईमेल",
+        cnt_hrs: "कार्य समय",
+        cnt_hrs_val: "24 घंटे खुला • सोमवार से रविवार",
+        cnt_box2: "मुख्य कार्यालय का पता",
+        cnt_addr: "<strong>SevaDeep Services</strong><br />न्यू मैनपुरा, दानापुर कैंट,<br />सगुना मोड़ (सप्त देवी मंदिर के पास),<br />पटना, बिहार — भारत",
+        cnt_cov: "सेवा क्षेत्र: दानापुर कैंट, सगुना मोड़, बेली रोड, खगौल, गोला रोड और मध्य पटना।",
+        cnt_call: "अभी कॉल करें",
+        cnt_wa: "व्हाट्सएप चैट",
+        ft_desc: 'संस्थापक: <strong class="text-white">दीपक कुमार</strong>। दानापुर और पटना में ₹49 से शुरू होने वाली 24/7 भरोसेमंद लोकल सहायता, फैसिलिटी मैनेजमेंट और मैनपावर भर्ती सेवा।',
+        ft_nav: "त्वरित नेविगेशन",
+        ft_addr_t: "कार्यालय का पता",
+        ft_addr: "न्यू मैनपुरा, दानापुर कैंट, सगुना मोड़ (सप्त देवी मंदिर के पास), पटना, बिहार",
+        mob_call: "हेल्पलाइन कॉल",
+        mob_apply: "नौकरी पोर्टल"
+      }
+    };
+
+    function setLanguage(lang) {
+      document.documentElement.lang = lang;
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (translations[lang] && translations[lang][key]) {
+          el.innerHTML = translations[lang][key];
+        }
+      });
+
+      document.querySelectorAll('[data-placeholder-' + lang + ']').forEach(el => {
+        el.placeholder = el.getAttribute('data-placeholder-' + lang);
+      });
+
+      const btnEn = document.getElementById('lang-en');
+      const btnHi = document.getElementById('lang-hi');
+      if (lang === 'en') {
+        btnEn.className = "px-2.5 py-1.5 rounded-md bg-white text-brand-navy shadow-sm transition";
+        btnHi.className = "px-2.5 py-1.5 rounded-md text-slate-600 hover:text-brand-navy transition";
+      } else {
+        btnHi.className = "px-2.5 py-1.5 rounded-md bg-white text-brand-navy shadow-sm transition";
+        btnEn.className = "px-2.5 py-1.5 rounded-md text-slate-600 hover:text-brand-navy transition";
+      }
+    }
+
+    function switchView(viewName, scrollToBooking = false) {
+      document.querySelectorAll('.view-section').forEach(sec => sec.classList.add('hidden'));
+      document.querySelectorAll('.nav-link').forEach(link => link.classList.remove('active'));
+
+      const target = document.getElementById('view-' + viewName);
+      if (target) target.classList.remove('hidden');
+
+      const navBtn = document.getElementById('nav-' + viewName);
+      if (navBtn && navBtn.classList.contains('nav-link')) {
+        navBtn.classList.add('active');
+      }
+
+      document.getElementById('mobile-menu').classList.add('hidden');
+
+      if (scrollToBooking) {
+        const card = document.getElementById('quick-book-card');
+        if (card) card.scrollIntoView({ behavior: 'smooth' });
+      } else {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    }
+
+    function selectServiceAndBook(serviceValue) {
+      const dropdown = document.getElementById('custService');
+      if (dropdown) dropdown.value = serviceValue;
+      switchView('home', true);
+    }
+
+    document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+
+    function resetBookingForm() {
+      document.getElementById('custThankYou').classList.add('hidden');
+      const form = document.getElementById('custBookingForm');
+      form.reset();
+      const btn = form.querySelector('button[type="button"]');
+      if (btn) {
+        btn.disabled = false;
+        btn.innerHTML = 'Confirm Service Request →';
+      }
+      form.classList.remove('hidden');
+    }
+
+    // Fast Background AJAX Customer Booking
+    async function handleCustomerBooking() {
+      const form = document.getElementById('custBookingForm');
+      if (!form.checkValidity()) {
+        form.reportValidity();
+        return;
+      }
+
+      const alsoWa = document.getElementById('custAlsoWa').checked;
+      if (alsoWa) {
+        const name = document.getElementById('custName').value.trim();
+        const phone = document.getElementById('custPhone').value.trim();
+        const service = document.getElementById('custService').value;
+        const area = document.getElementById('custArea').value.trim();
+        const note = document.getElementById('custNote').value.trim();
+
+        let msg = `*Service Booking Request - SevaDeep*%0A`;
+        msg += `Name: ${encodeURIComponent(name)}%0A`;
+        msg += `Phone: ${encodeURIComponent(phone)}%0A`;
+        msg += `Service: ${encodeURIComponent(service)}%0A`;
+        msg += `Location: ${encodeURIComponent(area)}%0A`;
+        if (note) msg += `Details: ${encodeURIComponent(note)}%0A`;
+
+        window.open(`https://wa.me/918579920667?text=${msg}`, '_blank');
+      }
+
+      const btn = form.querySelector('button[type="button"]');
+      if (btn) {
+        btn.disabled = true;
+        btn.innerHTML = '⏳ Sending Request...';
+      }
+
+      try {
+        await fetch('https://formsubmit.co/ajax/sevadeepservices@gmail.com', {
+          method: 'POST',
+          body: new FormData(form)
+        });
+      } catch (e) {
+        form.submit();
+        return;
+      }
+
+      form.classList.add('hidden');
+      document.getElementById('custThankYou').classList.remove('hidden');
+    }
+
+    // Job Application Handlers
+    function generateAppId() {
+      return 'SD-' + new Date().getFullYear() + '-' + Math.floor(1000 + Math.random() * 9000);
+    }
+
+    let currentAppId = generateAppId();
+    document.getElementById('appIdField').value = currentAppId;
+
+    function resetJobForm() {
+      document.getElementById('jobThankYouBanner').classList.add('hidden');
+      const form = document.getElementById('jobForm');
+      form.reset();
+      currentAppId = generateAppId();
+      document.getElementById('appIdField').value = currentAppId;
+      const submitBtn = document.getElementById('jobSubmitBtn');
+      if (submitBtn) {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = 'Submit Application &amp; Upload Resume →';
+        submitBtn.classList.remove('opacity-75', 'cursor-not-allowed');
+      }
+      form.classList.remove('hidden');
+    }
+
+    function toggleExpFields() {
+      const expType = document.getElementById('expType').value;
+      const compBox = document.getElementById('prevCompanyBox');
+      const roleBox = document.getElementById('prevRoleBox');
+      if (expType === 'Experienced') {
+        compBox.classList.remove('hidden');
+        roleBox.classList.remove('hidden');
+      } else {
+        compBox.classList.add('hidden');
+        roleBox.classList.add('hidden');
+      }
+    }
+
+    function validateFileSize(input) {
+      if (input.files && input.files[0]) {
+        if (input.files[0].size > 5 * 1024 * 1024) {
+          alert('File size must be under 5 MB.');
+          input.value = '';
+        }
+      }
+    }
+
+    // Fast Background AJAX Job Submission with Resume Attachment
+    async function handleJobApplication() {
+      const form = document.getElementById('jobForm');
+      if (!form.checkValidity()) {
+        form.reportValidity();
+        return;
+      }
+
+      const alsoWa = document.getElementById('jobAlsoWa').checked;
+      if (alsoWa) {
+        const name = document.getElementById('fullName').value.trim();
+        const mobile = document.getElementById('mobile').value.trim();
+        const pos = document.getElementById('position').value;
+        const jType = document.getElementById('jobType').value;
+        const city = document.getElementById('city').value.trim();
+
+        let msg = `*Job Application (${currentAppId})*%0A`;
+        msg += `Name: ${encodeURIComponent(name)}%0A`;
+        msg += `Mobile: ${encodeURIComponent(mobile)}%0A`;
+        msg += `Position: ${encodeURIComponent(pos)} (${encodeURIComponent(jType)})%0A`;
+        msg += `Location: ${encodeURIComponent(city)}%0A`;
+        msg += `Resume & Declaration submitted via website.`;
+
+        window.open(`https://wa.me/918579920667?text=${msg}`, '_blank');
+      }
+
+      const submitBtn = document.getElementById('jobSubmitBtn');
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = '⏳ Uploading Resume & Submitting...';
+        submitBtn.classList.add('opacity-75', 'cursor-not-allowed');
+      }
+
+      try {
+        const response = await fetch('https://formsubmit.co/ajax/sevadeepservices@gmail.com', {
+          method: 'POST',
+          body: new FormData(form)
+        });
+        if (response.ok) {
+          form.classList.add('hidden');
+          document.getElementById('shownAppId').innerText = currentAppId;
+          document.getElementById('jobThankYouBanner').classList.remove('hidden');
+          document.getElementById('view-careers').scrollIntoView({ behavior: 'smooth' });
+          return;
+        }
+      } catch (e) {
+        // Fallback if needed
+      }
+
+      form.submit();
+    }
+  </script>
+</body>
+</html>
